@@ -1,0 +1,91 @@
+@prefix ex: <https://example.org/tg15/profile/v0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:sample a ex:RegularTransmittance ;
+    ex:quantityKind ex:regularTransmittance ;
+    ex:provenance "synthetic" ;
+    ex:unit "fraction" ;
+    ex:geometry "SYN-NORMAL-INCIDENCE" ;
+    ex:value "0.82"^^xsd:decimal .
+
+ex:haze a ex:OperationalHaze ;
+    ex:provenance "synthetic" ;
+    ex:unit "fraction" ;
+    ex:geometry "SYN-DIFFUSE-TOTAL-APERTURE" ;
+    ex:diffuseTransmitted "0.07"^^xsd:decimal ;
+    ex:totalTransmitted "1.00"^^xsd:decimal .
+
+ex:directional a ex:DirectionalResponse ;
+    ex:quantityKind ex:directionalResponse ;
+    ex:provenance "synthetic" ;
+    ex:unit "sr-1" ;
+    ex:geometry "SYN-IN-0-OUT-30" ;
+    ex:incidentDirection "SYN-IN-0" ;
+    ex:viewDirection "SYN-OUT-30" ;
+    ex:value "0.12"^^xsd:decimal .
+
+ex:color a ex:ChromaticCoordinate ;
+    ex:quantityKind ex:chromaticCoordinate ;
+    ex:provenance "synthetic" ;
+    ex:unit "dimensionless" ;
+    ex:geometry "SYN-COLOR-MEASUREMENT" ;
+    ex:observerId "SYN-OBSERVER-1" ;
+    ex:illuminantId "SYN-ILLUMINANT-1" ;
+    ex:xCoordinate "0.31"^^xsd:decimal ;
+    ex:yCoordinate "0.33"^^xsd:decimal ;
+    ex:value "0.31"^^xsd:decimal .
+
+ex:densityPerNm a ex:SpectralDensity ;
+    ex:quantityKind ex:spectralDensity ;
+    ex:provenance "synthetic" ;
+    ex:unit "synthetic-unit-per-nm" ;
+    ex:denominatorUnit "nm" ;
+    ex:integrationInterval "2"^^xsd:decimal ;
+    ex:integralValue "10"^^xsd:decimal ;
+    ex:value "5"^^xsd:decimal ;
+    ex:geometry "SYN-WAVELENGTH-INTERVAL" .
+
+ex:densityPerM a ex:SpectralDensity ;
+    ex:quantityKind ex:spectralDensity ;
+    ex:provenance "synthetic" ;
+    ex:unit "synthetic-unit-per-m" ;
+    ex:denominatorUnit "m" ;
+    ex:integrationInterval "0.000000002"^^xsd:decimal ;
+    ex:integralValue "10"^^xsd:decimal ;
+    ex:value "5000000000"^^xsd:decimal ;
+    ex:geometry "SYN-WAVELENGTH-INTERVAL" .
+
+ex:currentResponse a ex:Responsivity ;
+    ex:quantityKind ex:responsivity ;
+    ex:provenance "synthetic" ;
+    ex:unit "A/W" ;
+    ex:geometry "SYN-ELECTRICAL-READOUT" ;
+    ex:value "0.002"^^xsd:decimal ;
+    ex:uncertainty "0.00001"^^xsd:decimal .
+
+ex:voltageResponse a ex:Responsivity ;
+    ex:quantityKind ex:responsivity ;
+    ex:provenance "synthetic" ;
+    ex:unit "V/W" ;
+    ex:geometry "SYN-ELECTRICAL-READOUT" ;
+    ex:value "2000"^^xsd:decimal ;
+    ex:uncertainty "10"^^xsd:decimal ;
+    ex:transimpedanceOhm "1000000"^^xsd:decimal .
+
+ex:inverseCase a ex:InconsistencyCase ; ex:inconsistencyKind "inverse" ; ex:explicitMapping "synthetic-AW-to-VW" ; ex:evidenceReference "SYN-EVIDENCE-INV-01" .
+ex:definitionCase a ex:InconsistencyCase ; ex:inconsistencyKind "definition" ; ex:inputQuantity "current" ; ex:outputQuantity "voltage" ; ex:evidenceReference "SYN-EVIDENCE-DEF-01" .
+ex:densityCase a ex:InconsistencyCase ; ex:inconsistencyKind "density" ; ex:evidenceReference "SYN-EVIDENCE-DENS-01" .
+ex:spectralCase a ex:InconsistencyCase ; ex:inconsistencyKind "spectral_dependence" ; ex:wavelengthNm "532"^^xsd:decimal ; ex:spectralRole "sampled" ; ex:evidenceReference "SYN-EVIDENCE-SPEC-01" .
+
+ex:pointParameter a ex:SyntheticServiceParameter ; ex:parameterKind "point" ; ex:parameterRole "wavelength" ; ex:parameterUnit "nm" ; ex:parameterValue "532"^^xsd:decimal ; ex:fieldCardinality "1"^^xsd:positiveInteger .
+ex:rangeParameter a ex:SyntheticServiceParameter ; ex:parameterKind "range" ; ex:parameterRole "wavelength_interval" ; ex:parameterUnit "nm" ; ex:lowerBound "400"^^xsd:decimal ; ex:upperBound "700"^^xsd:decimal ; ex:fieldCardinality "1"^^xsd:positiveInteger .
+ex:toleranceParameter a ex:SyntheticServiceParameter ; ex:parameterKind "tolerance" ; ex:parameterRole "response_tolerance" ; ex:parameterUnit "percent" ; ex:parameterValue "0.5"^^xsd:decimal ; ex:fieldCardinality "1"^^xsd:positiveInteger .
+ex:bandwidthParameter a ex:SyntheticServiceParameter ; ex:parameterKind "bandwidth" ; ex:parameterRole "optical_bandwidth" ; ex:parameterUnit "nm" ; ex:lowerBound "10"^^xsd:decimal ; ex:upperBound "20"^^xsd:decimal ; ex:fieldCardinality "1"^^xsd:positiveInteger .
+
+ex:dispersion a ex:Measurement ;
+    ex:quantityKind ex:dispersion ;
+    ex:provenance "synthetic" ;
+    ex:unit "ps*m^(-1/2)" ;
+    ex:geometry "SYN-FIBER" ;
+    ex:exponentNumerator -1 ;
+    ex:exponentDenominator "2"^^xsd:positiveInteger .

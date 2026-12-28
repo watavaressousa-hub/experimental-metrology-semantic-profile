@@ -1,0 +1,9 @@
+{
+  "record_id": "SYN-TR-R02-01",
+  "provenance": "synthetic_new",
+  "quantity_kind": "regular_transmittance",
+  "unit": "fraction",
+  "value": "0.82",
+  "standard_uncertainty": "0.004",
+  "geometry": "SYN-NORMAL-INCIDENCE"
+}

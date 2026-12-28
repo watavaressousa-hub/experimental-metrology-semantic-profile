@@ -1,0 +1,10 @@
+PREFIX ex: <https://example.org/tg15/profile/v0.1/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?measurement ?kind ?value ?unit WHERE {
+  ?measurement a/rdfs:subClassOf* ex:Measurement ;
+               ex:quantityKind ?kind ;
+               ex:value ?value ;
+               ex:unit ?unit ;
+               ex:provenance "synthetic" .
+}
+ORDER BY ?measurement

@@ -1,0 +1,54 @@
+@prefix ex: <https://example.org/tg15/profile/v0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:ExperimentalProfile a owl:Ontology ;
+    rdfs:label "Perfil experimental sintético TG15"@pt-BR ;
+    rdfs:comment "Namespace de demonstração sem status oficial ou registro persistente."@pt-BR .
+
+ex:Measurement a owl:Class .
+ex:RegularTransmittance a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:OperationalHaze a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:DirectionalResponse a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:ChromaticCoordinate a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:SpectralDensity a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:Responsivity a owl:Class ; rdfs:subClassOf ex:Measurement .
+ex:InconsistencyCase a owl:Class .
+ex:SyntheticServiceParameter a owl:Class .
+
+ex:quantityKind a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:string .
+ex:value a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:decimal .
+ex:unit a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:string .
+ex:provenance a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:string .
+ex:geometry a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:string .
+ex:diffuseTransmitted a owl:DatatypeProperty ; rdfs:domain ex:OperationalHaze ; rdfs:range xsd:decimal .
+ex:totalTransmitted a owl:DatatypeProperty ; rdfs:domain ex:OperationalHaze ; rdfs:range xsd:decimal .
+ex:denominatorUnit a owl:DatatypeProperty ; rdfs:domain ex:SpectralDensity ; rdfs:range xsd:string .
+ex:integrationInterval a owl:DatatypeProperty ; rdfs:domain ex:SpectralDensity ; rdfs:range xsd:decimal .
+ex:integralValue a owl:DatatypeProperty ; rdfs:domain ex:SpectralDensity ; rdfs:range xsd:decimal .
+ex:transimpedanceOhm a owl:DatatypeProperty ; rdfs:domain ex:Responsivity ; rdfs:range xsd:decimal .
+ex:uncertainty a owl:DatatypeProperty ; rdfs:domain ex:Measurement ; rdfs:range xsd:decimal .
+ex:inconsistencyKind a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:evidenceReference a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:explicitMapping a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:inputQuantity a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:outputQuantity a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:wavelengthNm a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:decimal .
+ex:spectralRole a owl:DatatypeProperty ; rdfs:domain ex:InconsistencyCase ; rdfs:range xsd:string .
+ex:observerId a owl:DatatypeProperty ; rdfs:domain ex:ChromaticCoordinate ; rdfs:range xsd:string .
+ex:illuminantId a owl:DatatypeProperty ; rdfs:domain ex:ChromaticCoordinate ; rdfs:range xsd:string .
+ex:xCoordinate a owl:DatatypeProperty ; rdfs:domain ex:ChromaticCoordinate ; rdfs:range xsd:decimal .
+ex:yCoordinate a owl:DatatypeProperty ; rdfs:domain ex:ChromaticCoordinate ; rdfs:range xsd:decimal .
+ex:incidentDirection a owl:DatatypeProperty ; rdfs:domain ex:DirectionalResponse ; rdfs:range xsd:string .
+ex:viewDirection a owl:DatatypeProperty ; rdfs:domain ex:DirectionalResponse ; rdfs:range xsd:string .
+ex:exponentNumerator a owl:DatatypeProperty ; rdfs:range xsd:integer .
+ex:exponentDenominator a owl:DatatypeProperty ; rdfs:range xsd:positiveInteger .
+ex:parameterRole a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:string .
+ex:parameterKind a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:string .
+ex:parameterUnit a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:string .
+ex:parameterValue a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:decimal .
+ex:fieldCardinality a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:positiveInteger .
+ex:lowerBound a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:decimal .
+ex:upperBound a owl:DatatypeProperty ; rdfs:domain ex:SyntheticServiceParameter ; rdfs:range xsd:decimal .

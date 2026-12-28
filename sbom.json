@@ -1,0 +1,181 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "tg15-synthetic-semantic-profile",
+      "version": "0.1.0-draft.7",
+      "description": "Apache-2.0 is the holder's current license determination for original and synthetic materials. Acceptance of this exact candidate hash and external publication remain pending; third-party distributions are referenced and not bundled.",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "value": "Windows 10, Python 3.13.17; all eight versions in requirements-lock.txt matched importlib.metadata and pip check passed. Distributions and wheels are not bundled; wheel hashes are not asserted.",
+        "name": "tg15:dependency-evidence"
+      },
+      {
+        "value": "Apache-2.0 maintained by current owner determination; exact archive-hash acceptance and external publication remain pending.",
+        "name": "tg15:license-state"
+      },
+      {
+        "value": "TG15-PUB004-R02-20261226-01",
+        "name": "tg15:run"
+      },
+      {
+        "value": "R02 results are external and identify the exact final candidate ZIP. Two clean extractions were tested. No result is claimed for a different archive hash.",
+        "name": "tg15:validation"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "html5rdf",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/html5rdf@1.2.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "bom-ref": "pkg:pypi/html5rdf@1.2.1"
+    },
+    {
+      "type": "library",
+      "name": "owlrl",
+      "version": "7.1.4",
+      "purl": "pkg:pypi/owlrl@7.1.4",
+      "licenses": [
+        {
+          "expression": "W3C"
+        }
+      ],
+      "bom-ref": "pkg:pypi/owlrl@7.1.4"
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ],
+      "bom-ref": "pkg:pypi/packaging@26.4"
+    },
+    {
+      "type": "library",
+      "name": "prettytable",
+      "version": "3.19.0",
+      "purl": "pkg:pypi/prettytable@3.19.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "bom-ref": "pkg:pypi/prettytable@3.19.0"
+    },
+    {
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "purl": "pkg:pypi/pyparsing@3.3.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "bom-ref": "pkg:pypi/pyparsing@3.3.4"
+    },
+    {
+      "type": "library",
+      "name": "pyshacl",
+      "version": "0.30.1",
+      "purl": "pkg:pypi/pyshacl@0.30.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "bom-ref": "pkg:pypi/pyshacl@0.30.1"
+    },
+    {
+      "type": "library",
+      "name": "rdflib",
+      "version": "7.5.0",
+      "purl": "pkg:pypi/rdflib@7.5.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "bom-ref": "pkg:pypi/rdflib@7.5.0"
+    },
+    {
+      "type": "library",
+      "name": "wcwidth",
+      "version": "0.9.6",
+      "purl": "pkg:pypi/wcwidth@0.9.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "bom-ref": "pkg:pypi/wcwidth@0.9.6"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/html5rdf@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/owlrl@7.1.4",
+      "dependsOn": [
+        "pkg:pypi/rdflib@7.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/prettytable@3.19.0",
+      "dependsOn": [
+        "pkg:pypi/wcwidth@0.9.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyparsing@3.3.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyshacl@0.30.1",
+      "dependsOn": [
+        "pkg:pypi/owlrl@7.1.4",
+        "pkg:pypi/packaging@26.4",
+        "pkg:pypi/prettytable@3.19.0",
+        "pkg:pypi/rdflib@7.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rdflib@7.5.0",
+      "dependsOn": [
+        "pkg:pypi/html5rdf@1.2.1",
+        "pkg:pypi/pyparsing@3.3.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/wcwidth@0.9.6",
+      "dependsOn": []
+    }
+  ],
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json"
+}

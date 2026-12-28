@@ -1,0 +1,9 @@
+{
+  "provenance": "synthetic",
+  "parameters": [
+    {"kind":"point","role":"wavelength","unit":"nm","values":[532],"field_cardinality":1},
+    {"kind":"range","role":"wavelength_interval","unit":"nm","values":[400,700],"field_cardinality":1},
+    {"kind":"tolerance","role":"response_tolerance","unit":"percent","values":[0.5],"field_cardinality":1},
+    {"kind":"bandwidth","role":"optical_bandwidth","unit":"nm","values":[10,20],"field_cardinality":1}
+  ]
+}

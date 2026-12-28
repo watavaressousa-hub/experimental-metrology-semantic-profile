@@ -1,0 +1,68 @@
+@prefix ex: <https://example.org/tg15/profile/v0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:badTransmittance a ex:RegularTransmittance ;
+    ex:quantityKind ex:regularTransmittance ;
+    ex:provenance "synthetic" ;
+    ex:unit "fraction" ;
+    ex:geometry "SYN-NORMAL-INCIDENCE" ;
+    ex:value "1.20"^^xsd:decimal .
+
+ex:badHaze a ex:OperationalHaze ;
+    ex:quantityKind ex:operationalHaze ;
+    ex:provenance "synthetic" ;
+    ex:unit "fraction" ;
+    ex:geometry "SYN-APERTURE" ;
+    ex:diffuseTransmitted "1.20"^^xsd:decimal ;
+    ex:totalTransmitted "1.00"^^xsd:decimal .
+
+ex:badVoltageResponsivity a ex:Responsivity ;
+    ex:quantityKind ex:responsivity ;
+    ex:provenance "synthetic" ;
+    ex:unit "V/W" ;
+    ex:geometry "SYN-ELECTRICAL-READOUT" ;
+    ex:value "2000"^^xsd:decimal .
+
+ex:badVoltageZeroGain a ex:Responsivity ;
+    ex:quantityKind ex:responsivity ;
+    ex:provenance "synthetic" ;
+    ex:unit "V/W" ;
+    ex:geometry "SYN-ELECTRICAL-READOUT" ;
+    ex:value "0"^^xsd:decimal ;
+    ex:transimpedanceOhm "0"^^xsd:decimal .
+
+ex:badVoltageNegativeGain a ex:Responsivity ;
+    ex:quantityKind ex:responsivity ;
+    ex:provenance "synthetic" ;
+    ex:unit "V/W" ;
+    ex:geometry "SYN-ELECTRICAL-READOUT" ;
+    ex:value "-2000"^^xsd:decimal ;
+    ex:transimpedanceOhm "-1000000"^^xsd:decimal .
+
+ex:badInversion a ex:InconsistencyCase ;
+    ex:inconsistencyKind "inverse" .
+
+ex:badRange a ex:SyntheticServiceParameter ;
+    ex:parameterKind "range" ;
+    ex:parameterRole "wavelength_interval" ;
+    ex:parameterUnit "nm" ;
+    ex:lowerBound "700"^^xsd:decimal ;
+    ex:upperBound "400"^^xsd:decimal ;
+    ex:fieldCardinality "1"^^xsd:positiveInteger .
+
+ex:badExponent a ex:Measurement ;
+    ex:quantityKind ex:dispersion ;
+    ex:provenance "synthetic" ;
+    ex:unit "ps*m^(-1/0)" ;
+    ex:geometry "SYN-FIBER" ;
+    ex:exponentNumerator -1 ;
+    ex:exponentDenominator "0"^^xsd:positiveInteger .
+
+ex:badColor a ex:ChromaticCoordinate ;
+    ex:provenance "synthetic" ;
+    ex:unit "dimensionless" ;
+    ex:geometry "SYN-COLOR-MEASUREMENT" ;
+    ex:observerId "SYN-OBSERVER-1" ;
+    ex:illuminantId "SYN-ILLUMINANT-1" ;
+    ex:xCoordinate "0.70"^^xsd:decimal ;
+    ex:yCoordinate "0.50"^^xsd:decimal .
