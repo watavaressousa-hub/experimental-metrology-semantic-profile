@@ -5,9 +5,9 @@
   "metadata": {
     "component": {
       "type": "application",
-      "name": "tg15-synthetic-semantic-profile",
-      "version": "0.1.0-draft.7",
-      "description": "Apache-2.0 is the holder's current license determination for original and synthetic materials. Acceptance of this exact candidate hash and external publication remain pending; third-party distributions are referenced and not bundled.",
+      "name": "experimental-metrology-semantic-profile",
+      "version": "0.1.0-draft.8",
+      "description": "Experimental semantic profile and synthetic examples for selected optical metrology concepts. Original and synthetic project content is licensed under Apache-2.0; third-party distributions are referenced and are not bundled.",
       "licenses": [
         {
           "expression": "Apache-2.0"
@@ -16,20 +16,16 @@
     },
     "properties": [
       {
-        "value": "Windows 10, Python 3.13.17; all eight versions in requirements-lock.txt matched importlib.metadata and pip check passed. Distributions and wheels are not bundled; wheel hashes are not asserted.",
-        "name": "tg15:dependency-evidence"
+        "name": "tg15:dependency-evidence",
+        "value": "The package versions listed here match requirements-lock.txt. Third-party distributions and wheels are not bundled; wheel-file hashes are not asserted."
       },
       {
-        "value": "Apache-2.0 maintained by current owner determination; exact archive-hash acceptance and external publication remain pending.",
-        "name": "tg15:license-state"
+        "name": "tg15:license-scope",
+        "value": "Apache-2.0 applies to original and synthetic project content identified by MANIFEST.sha256. Third-party packages retain their own licenses."
       },
       {
-        "value": "TG15-PUB004-R02-20261226-01",
-        "name": "tg15:run"
-      },
-      {
-        "value": "R02 results are external and identify the exact final candidate ZIP. Two clean extractions were tested. No result is claimed for a different archive hash.",
-        "name": "tg15:validation"
+        "name": "tg15:validation",
+        "value": "Validation reports are maintained separately and identify the exact package archive SHA-256 and the environment used."
       }
     ]
   },

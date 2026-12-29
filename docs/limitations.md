@@ -1,18 +1,18 @@
-# Limitações
+# Limitations
 
-- Conteúdo experimental, privado e sintético, sem serviço de calibração real.
-- Namespace example.org reservado para exemplo; não é PID registrado nem namespace oficial.
-- A implementação Python verifica regras locais específicas e não é sistema geral de unidades.
-- A execução R02 de RDF, OWL-RL, SHACL, Meta-SHACL e SPARQL para esta candidata é registrada no relatório externo vinculado ao hash final do ZIP; isso cobre somente os casos sintéticos listados.
-- Os ensaios exercitam o grafo positivo, nove casos negativos isolados, Meta-SHACL e a consulta SPARQL de demonstração. Eles não constituem prova geral de consistência nem cobrem todo comportamento possível.
-- Os cálculos numéricos são implementações Python testadas com oráculos independentes; não são inferidos por OWL-RL ou SHACL.
-- As conversões de densidade exigem definição da variável de integração e conservam uma integral definida. Dimensão isolada não define equivalência de grandezas.
-- A relação A/W para V/W exige transimpedância e incertezas independentes; a expressão não modela correlações.
-- Haze é uma razão operacional sintética. Geometria, abertura e convenção precisam ser especificadas para qualquer aplicação real.
-- TRE é definido aqui como erro relativo percentual entre duas transmitâncias de exemplo.
-- Os exemplos de ponto, faixa, tolerância e largura de banda não representam serviços ou entradas reais da KCDB.
-- A demonstração colorimétrica exige observador e iluminante identificados, mas usa identificadores sintéticos.
-- A consulta SPARQL recupera apenas nós com quantityKind, value, unit e provenance. As fixtures haze e dispersion não têm ex:value e ficam fora da tabela retornada.
-- A execução R02 utilizou versões fixadas no lock dentro de um ambiente local; o cache não forneceu hashes de arquivos wheel. As versões foram confirmadas, mas a origem binária histórica não foi reconstruída.
-- Não há alegação de conformidade CIE, SIDF, CCPR, BIPM, KCDB, ISO/IEC 17025 ou de rastreabilidade metrológica.
-- O titular determinou a manutenção de Apache-2.0 para o escopo original e sintético desta linha de candidatas. A aceitação do hash exato, a revisão independente e o gate externo PUB-005 permanecem decisões separadas; dependências de terceiros não são incorporadas.
+- The content is experimental and synthetic; it does not provide a real calibration service.
+- The `example.org` namespace is reserved for examples. It is not a registered persistent identifier or an official namespace.
+- The Python implementation checks the documented local rules and is not a general-purpose unit system.
+- RDF, OWL-RL, SHACL, Meta-SHACL, and SPARQL checks cover only the synthetic cases listed in the package.
+- The engine checks exercise a positive graph, nine isolated negative cases, Meta-SHACL, and the demonstration query. They do not establish general consistency or cover every possible behavior.
+- Numeric calculations are Python implementations checked against the documented oracles. They are not inferred by OWL-RL or SHACL.
+- Spectral-density conversions require a defined integration quantity and preserve a specified integral. Dimensions alone do not establish equivalence between quantities.
+- Converting A/W to V/W requires transimpedance. The uncertainty calculation assumes independent inputs and does not model correlations.
+- Haze is represented as a synthetic operational ratio. A real application requires specified geometry, aperture, and convention.
+- TRE is defined here as the relative percentage error between two example transmittance values.
+- Point, range, tolerance, and bandwidth examples do not represent actual KCDB services or entries.
+- The colorimetry demonstration requires identified observer and illuminant inputs; its identifiers are synthetic.
+- The SPARQL query selects only nodes with `quantityKind`, `value`, `unit`, and `provenance`. The haze and dispersion fixtures do not contain `ex:value` and are therefore absent from the result table.
+- The package does not claim CIE, SIDF, CCPR, BIPM, KCDB, or ISO/IEC 17025 conformance, or metrological traceability.
+- Third-party dependencies retain their own licenses and are not included in the archive. Their wheel-file hashes are not asserted by this package.
+- Validation results apply only to the exact archive identified by the SHA-256 recorded with the results.

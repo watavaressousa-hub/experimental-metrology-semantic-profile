@@ -1,7 +1,5 @@
-# Termos de acesso e licença
+# Access terms and license
 
-Objeto: materiais originais e sintéticos incluídos no manifesto `MANIFEST.sha256` desta candidata privada.
+The original and synthetic project content identified by `MANIFEST.sha256` is licensed under the Apache License, Version 2.0 (`Apache-2.0`). The license text in `LICENSE` governs copying, modification, and redistribution of that content, including its conditions, notices, and limitations.
 
-O titular determinou que Apache License, Version 2.0 (Apache-2.0) seja mantida para esse escopo. A licença permite os usos previstos no seu texto, inclusive cópia, modificação e redistribuição sob suas condições, avisos e limitações. As dependências de terceiros são referenciadas, não incorporadas, e mantêm suas próprias licenças. Não são concedidos direitos de marca ou endosso institucional.
-
-A decisão sobre a licença não equivale à aceitação desta versão e do hash exato nem autoriza publicação. A candidata permanece privada enquanto a aceitação por hash, revisão independente e gate PUB-005 estiverem pendentes.
+Third-party dependencies are referenced, not bundled, and remain subject to their own licenses. No trademark rights or institutional endorsement are granted.

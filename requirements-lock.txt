@@ -1,5 +1,5 @@
-# Versões exatas observadas no venv local de referência; o R03 não instalou pacotes.
-# Para reproduzir, usar somente pacotes provenientes de repositório aprovado.
+# Package versions pinned for repeatable installation.
+# Use an approved package source when preparing an offline environment.
 html5rdf==1.2.1
 owlrl==7.1.4
 packaging==26.4

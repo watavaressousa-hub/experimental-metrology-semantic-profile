@@ -6,7 +6,7 @@
 
 ex:ExperimentalProfile a owl:Ontology ;
     rdfs:label "Perfil experimental sintético TG15"@pt-BR ;
-    rdfs:comment "Namespace de demonstração sem status oficial ou registro persistente."@pt-BR .
+    rdfs:comment "Demonstration namespace with no official status or persistent registry."@en .
 
 ex:Measurement a owl:Class .
 ex:RegularTransmittance a owl:Class ; rdfs:subClassOf ex:Measurement .

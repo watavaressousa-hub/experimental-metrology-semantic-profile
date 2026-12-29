@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Apache-2.0 is the current license determination for the original and synthetic materials. Cite this exact version and hash after owner acceptance; this private candidate has not been published."
-title: "Perfil semântico experimental para exemplos metrológicos sintéticos"
-version: "0.1.0-draft.7"
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Experimental Metrology Semantic Profile"
+version: "0.1.0-draft.8"
 type: software
 license: Apache-2.0
 authors:
   - family-names: "de Sousa"
     given-names: "Willian A T"
-abstract: "Candidata de demonstração com regras semânticas e exemplos metrológicos sintéticos."
+abstract: "Experimental semantic profile, validation shapes, and synthetic examples for selected optical metrology concepts."
